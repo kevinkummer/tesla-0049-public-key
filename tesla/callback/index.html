@@ -1,0 +1,11 @@
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<title>Tesla Login</title>
+<body style="font-family:sans-serif;max-width:40em;margin:2em auto">
+<h3>Tesla-Login: Code</h3>
+<p>Diesen Code komplett kopieren und an NOVA zurueckgeben (er gilt nur kurz und nur einmal):</p>
+<pre id="o" style="white-space:pre-wrap;word-break:break-all;background:#eee;padding:1em"></pre>
+<script>
+var p=new URLSearchParams(location.search);
+var t=p.get("code")?("code="+p.get("code")+"\nstate="+(p.get("state")||"")):("Kein Code. "+(p.get("error")||"")+" "+(p.get("error_description")||""));
+document.getElementById("o").textContent=t;
+</script></body>
